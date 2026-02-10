@@ -1,0 +1,9 @@
+appIdText = input.AppID.toLong();
+app = Main_Onboarding_Wizard[ID == appIdText];
+app.Do_they_hold_a_Professional_Trade_License=input.Do_they_hold_a_Professional_Trade_License;
+app.Do_they_hold_a_Professional_Trade_Certification=input.Do_they_hold_a_Professional_Trade_Certification;
+app.Employee_Details=input.Employee_Details;
+app.Professional_Trade_License=input.Professional_Trade_License;
+app.Professional_Trade_Certification=input.Professional_Trade_Certification;
+app.Location_Details_for_Employee = input.Location_Details_for_Employee;
+app = app;
